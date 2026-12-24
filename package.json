@@ -1,0 +1,8 @@
+{
+  "name": "madar-isometric-company-game",
+  "version": "0.2.0",
+  "private": true,
+  "description": "MADAR interactive isometric company simulation prototype",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}
