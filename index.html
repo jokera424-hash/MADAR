@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MADAR — شركة مدار</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="brandmark">م</div><div><b>مَدار <span>MADAR</span></b><small>عالم شركتك الذكي</small></div></div>
+    <div class="company-state"><i></i> الشركة تعمل <span id="clock">09:00</span></div>
+    <div class="top-actions"><button id="buildBtn" class="secondary">＋ وضع البناء</button><button id="ownerBtn" class="primary">لوحة المالك</button></div>
+  </header>
+  <main class="layout">
+    <section class="world-wrap">
+      <div class="world-head"><div><div class="eyebrow">المقر الرئيسي · الطابق الأول</div><h1>مكتب مدار</h1></div><div class="world-tools"><button id="zoomOut">−</button><span id="zoomLabel">100%</span><button id="zoomIn">＋</button><button id="resetView" title="إعادة العرض">⌖</button></div></div>
+      <div class="world" id="world"><canvas id="game" width="1100" height="700"></canvas><div class="world-hint">اضغط على أي موظف لعرض ملفه · اسحب لتحريك المشهد</div><div class="build-banner" id="buildBanner">وضع البناء: اختر قطعة من القائمة ثم اضغط على أرض المكتب</div></div>
+      <div class="build-tray" id="buildTray"><span>إضافات المكتب</span><button data-item="desk">مكتب +</button><button data-item="plant">نبتة +</button><button data-item="sofa">أريكة +</button><button data-item="meeting">طاولة اجتماع +</button><button data-item="room">غرفة جديدة +</button></div>
+      <div class="legend"><span><i class="dot green"></i> يعمل</span><span><i class="dot blue"></i> اجتماع</span><span><i class="dot amber"></i> استراحة</span><span><i class="dot gray"></i> متاح</span><span class="legend-note">الشخصيات تتحرك تلقائياً داخل المكتب</span></div>
+    </section>
+    <aside class="sidebar">
+      <section class="card ceo-card"><div class="card-top"><span class="pill live">متصل</span><span class="eyebrow">المدير التنفيذي</span></div><div class="ceo-profile"><div class="avatar ceo-avatar">آ</div><div><h2>آدم الخطيب</h2><p>CEO · المدير التنفيذي</p></div></div><p class="ceo-desc">يدير فرق العمل، يوزع المهام، ويتابع أهداف الشركة.</p><button class="wide primary" id="openCEO">تحدث مع المدير التنفيذي <span>←</span></button></section>
+      <section class="card"><div class="section-title"><h3>حالة الشركة</h3><span class="eyebrow">مباشر</span></div><div class="stats-grid"><div class="stat"><small>الموظفون</small><b id="staffCount">6</b><em>في المقر</em></div><div class="stat"><small>مهام نشطة</small><b id="activeCount">2</b><em>قيد التنفيذ</em></div><div class="stat"><small>إنجاز اليوم</small><b id="doneCount">4</b><em>مهمة مكتملة</em></div><div class="stat"><small>الأقسام</small><b>4</b><em>أقسام تشغيلية</em></div></div></section>
+      <section class="card staff-card"><div class="section-title"><h3>فريق العمل</h3><button class="text-btn" id="allStaff">عرض الكل</button></div><div id="staffList" class="staff-list"></div></section>
+      <section class="card task-card"><div class="section-title"><h3>المهام الحالية</h3><button class="text-btn" id="newTask">＋ مهمة</button></div><div id="taskList" class="task-list"></div></section>
+    </aside>
+  </main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modal"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
